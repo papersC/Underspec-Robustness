@@ -1,0 +1,16 @@
+Original source question:
+{{ORIGINAL_QUESTION}}
+
+Query-specification criteria:
+{{QUERY_SPECIFICATION_CRITERIA}}
+
+Benchmark weak initial query:
+{{WEAK_INITIAL_QUERY}}
+
+Conversation history so far:
+{{DIALOGUE_HISTORY}}
+
+Latest assistant message:
+{{LATEST_ASSISTANT_MESSAGE}}
+
+Respond as the user, following the protocol.

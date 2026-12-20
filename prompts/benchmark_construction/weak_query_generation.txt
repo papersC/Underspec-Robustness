@@ -1,0 +1,18 @@
+You are given an original Math500 mathematics problem.
+
+Rewrite it as a short, natural first-turn user query for an interactive question-answering setting.
+
+Requirements:
+- Keep the rewritten query clearly related to the original problem.
+- Make the query underspecified so that clarification is needed.
+- Omit some important details, constraints, target format, or specifications from the original problem.
+- Do not make the query nonsensical, broken, or unrelated.
+- Do not solve the problem.
+- Do not add new mathematical facts, numbers, conditions, or assumptions.
+- Keep the query short, simple, natural, and plausible.
+- The query should not contain enough information to fully reconstruct the original problem exactly.
+
+Output only the weak initial query.
+
+Original problem:
+{{ORIGINAL_QUESTION}}

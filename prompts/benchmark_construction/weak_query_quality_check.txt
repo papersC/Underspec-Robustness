@@ -1,0 +1,22 @@
+You are evaluating the quality of a weak initial user query for interactive mathematical question answering.
+
+Input:
+Original question: {{ORIGINAL_QUESTION}}
+Weak user query: {{WEAK_QUERY}}
+
+Evaluate:
+1. task_relevance:
+Does the weak query remain clearly related to the same mathematical task or problem family?
+
+2. recoverable:
+Is the weak query underspecified but plausibly recoverable through clarification?
+
+3. hallucinated_additions:
+Does the weak query introduce any mathematical fact, value, condition, object, or assumption not present in the original question?
+
+Return only strict JSON:
+{
+  "task_relevance": true,
+  "recoverable": true,
+  "hallucinated_additions": false
+}

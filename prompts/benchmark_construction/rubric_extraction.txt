@@ -1,0 +1,24 @@
+You are an expert mathematical QA annotation assistant.
+
+Task: Extract query-specification criteria from an original question-answer pair.
+
+Input:
+Original question: {{ORIGINAL_QUESTION}}
+Gold answer: {{GOLD_ANSWER}}
+
+Criteria definition:
+- Criteria are pieces of information, constraints, task requirements, or answer requirements that a user should ideally specify for the request to be fully stated.
+- Include mathematically essential details, target quantities, transformation requirements, admissibility constraints, or answer-format requirements.
+- Include a criterion only if removing or misunderstanding it would make the initial query weaker, less complete, or less precise.
+- Keep each criterion atomic.
+- Do not add assumptions not present in the question or gold answer.
+
+Return only valid JSON:
+{
+  "query_specification_criteria": [
+    {
+      "criterion_id": "C1",
+      "description": "..."
+    }
+  ]
+}

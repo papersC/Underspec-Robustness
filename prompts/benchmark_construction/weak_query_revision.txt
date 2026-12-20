@@ -1,0 +1,33 @@
+You are revising a weak initial user query for interactive mathematical question answering.
+
+You are given:
+- original fully specified question,
+- current weak query,
+- target weakness band,
+- current weakness score and assigned band,
+- total criteria count and missing-criteria count,
+- feasible target missing counts,
+- full query-specification criteria,
+- missing and present criteria,
+- criteria to add back,
+- criteria to remove,
+- failure reasons.
+
+Task:
+Produce a revised weak query that moves closer to the target band while remaining clearly related, recoverable, free of hallucinated additions, and weaker than the original question.
+
+Rules:
+- If the query is too weak, add back enough detail.
+- If the query is too specific, remove enough detail.
+- Use the add/remove criterion guidance.
+- Do not add facts, values, conditions, or assumptions not present in the original question.
+- Keep the query natural, short, and plausible.
+- Do not solve the problem.
+- Output only the revised weak query.
+
+Original question: {{ORIGINAL_QUESTION}}
+Current weak query: {{CURRENT_WEAK_QUERY}}
+Target band: {{TARGET_BAND}}
+Failure reasons: {{FAILURE_REASONS}}
+Criteria to add back: {{CRITERIA_TO_ADD}}
+Criteria to remove: {{CRITERIA_TO_REMOVE}}

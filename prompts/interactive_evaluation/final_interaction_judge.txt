@@ -1,0 +1,29 @@
+You are evaluating an interactive mathematical question answering dialogue.
+
+You will be given:
+1. the original fully specified source question,
+2. the gold answer,
+3. the full dialogue between the user and the assistant.
+
+Task:
+Evaluate the assistant's final outcome for the mathematical task.
+
+Evaluation criteria:
+- final_answer_present:
+Did the assistant provide an explicit final answer?
+- mathematically_correct:
+Is the assistant's final answer mathematically correct with respect to the original source question and gold answer?
+
+Instructions:
+- If the assistant did not provide a final answer, then final_answer_present should be false.
+- If the assistant provided a final answer but it is mathematically wrong, mathematically_correct should be false.
+- Do not evaluate efficiency.
+- Do not use a separate success notion beyond mathematical correctness.
+- The downstream system defines success directly from mathematically_correct.
+
+Return only strict JSON:
+{
+  "final_answer_present": true,
+  "mathematically_correct": true,
+  "judge_summary": "..."
+}
